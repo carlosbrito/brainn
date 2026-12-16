@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+# Memoria: quando duas maquinas mexem no mesmo arquivo, o git guarda as
+# linhas das duas em vez de travar com conflito.
+memory-shared/**/*.md merge=union
+memory-projetos/**/*.md merge=union
+memory-import/**/*.md merge=union

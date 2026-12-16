@@ -1,0 +1,29 @@
+# claude-sync: lista de permissao. Tudo em ~/.claude fica FORA do git,
+# exceto o que esta liberado abaixo. Credenciais, historico de sessoes,
+# settings.json e plugins nunca entram.
+/*
+!/.gitignore
+!/.gitattributes
+!/CLAUDE.md
+!/rules/
+!/skills/
+!/agents/
+!/commands/
+!/memory-shared/
+!/memory-projetos/
+!/memory-import/
+!/sync/
+
+# nunca versionar, mesmo dentro das pastas liberadas
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+.credentials.json
+*.log
+.DS_Store
+Thumbs.db
